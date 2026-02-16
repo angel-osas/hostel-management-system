@@ -1,7 +1,7 @@
 
   # Hostel Attendance Management System
 
-  This is a code bundle for Hostel Attendance Management System. The original project is available at https://www.figma.com/design/oErMQjgrnSu7XqYtujd7Dk/Hostel-Attendance-Management-System.
+  This is a code bundle for Hostel Attendance Management System. The original design project is available at https://www.behance.net/gallery/241806153/Hostel-Attendance-Management-Systems
 
   ## Running the code
 
